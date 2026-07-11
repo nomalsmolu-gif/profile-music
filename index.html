@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Lorn — Acid Rain</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background:
+        radial-gradient(circle at center, #0b2148 0%, #030916 48%, #000000 100%);
+
+      color: white;
+      font-family: "Courier New", monospace;
+    }
+
+    .player {
+      width: min(430px, 90vw);
+      padding: 28px 24px;
+
+      background: rgba(3, 12, 32, 0.94);
+
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      border-radius: 24px;
+
+      text-align: center;
+
+      box-shadow:
+        0 0 8px rgba(255, 255, 255, 0.25),
+        0 0 25px rgba(34, 82, 180, 0.75),
+        0 0 55px rgba(3, 26, 82, 0.9),
+        inset 0 0 30px rgba(1, 8, 28, 0.9);
+    }
+
+    .symbol {
+      margin-bottom: 12px;
+
+      font-size: 24px;
+      letter-spacing: 5px;
+
+      text-shadow:
+        0 0 5px white,
+        0 0 14px #4d82e6;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+
+      font-size: 18px;
+      letter-spacing: 2px;
+    }
+
+    p {
+      margin: 0 0 22px;
+
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    audio {
+      display: block;
+
+      width: 100%;
+      height: 42px;
+
+      filter:
+        drop-shadow(0 0 6px rgba(255, 255, 255, 0.25))
+        drop-shadow(0 0 14px rgba(44, 95, 205, 0.7));
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="player">
+
+    <div class="symbol">ᶻ 𝗓 𐰁</div>
+
+    <h1>LORN — ACID RAIN</h1>
+
+    <p>Press play to enter the depths.</p>
+
+    <audio controls loop preload="metadata">
+      <source
+        src="./Lorn%20-%20Acid%20Rain%20%28pesni.fm%29.mp3"
+        type="audio/mpeg"
+      >
+
+      Your browser does not support audio playback.
+    </audio>
+
+  </main>
+
+</body>
+</html>
